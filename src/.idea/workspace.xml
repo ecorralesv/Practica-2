@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="446c9d5c-31d9-4bbb-b362-34e7f1abc491" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../../../Note.JS/node_modules/iconv-lite/.idea/iconv-lite.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../Practica2/node_modules/iconv-lite/.idea/iconv-lite.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../AlgoritmosOrdenamientoBusqueda/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../AlgoritmosOrdenamientoBusqueda/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../AlgoritmosOrdenamientoBusqueda/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../AlgoritmosOrdenamientoBusqueda/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../AlgoritmosOrdenamientoBusqueda/AlgoritmosOrdenamientoBusqueda.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../AnalisisExpresionesAritmeticas/AnalisisExpresionesAritmeticas.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../AnalisisExpresionesAritmeticas/src/Nodo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../AnalisisExpresionesAritmeticas/src/PilaDinamica.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../ArbolBinario/ArbolBinario.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../ColaEstatica/ColaEstatica.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Encapsulamiento/Encapsulamiento.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../NodosEjercicio1/ListaEnlazadaSimple.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../PilaEstatica/PilaEstaticaYdinamica.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ArbolBMas.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NodoArbolBMas.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../ProyectoFormas/ProyectoFormas1.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../ProyectoPrueba/ProyectoPrueba.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../PruebaCorta1/PruebaCorta1.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../RelacionesObjetos/RelacionesObjetos.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../SistemaVentas/SistemaVentas.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../herenciaEjemplo/herenciaEjemplo.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../perro/perro.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../segundaPruebaCorta/segundaPruebaCorta.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../SistemaFarmacia/src/NodoLista.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../SistemaFarmacia/src/NodoLista.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../Fortnite/FortniteGame/Content/Paks/pakchunk1040optional-WindowsClient.pak" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../../../../../" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "ecorralesv"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "git@github.com:ecorralesv/SistemaFarmacia.git",
+    "accountId": "76c38333-0a8c-4844-9f79-024f503bf3a9"
+  }
+}]]></component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 8
+}]]></component>
+  <component name="ProjectId" id="35GuGhpQvgnCBbHJsOmAerHCxF2" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "main",
+    "last_opened_file_path": "D:/Felipe Ramírez/Documents/Progamacion orientada a objetos/Practica2/src"
+  }
+}]]></component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="446c9d5c-31d9-4bbb-b362-34e7f1abc491" name="Changes" comment="" />
+      <created>1762748636340</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1762748636340</updated>
+    </task>
+    <servers />
+  </component>
+</project>
